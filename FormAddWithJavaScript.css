@@ -1,0 +1,170 @@
+body {
+  font-family: 'Times New Roman', Times, serif;
+  background: black;
+  margin: 0;
+  padding: 20px;
+}
+
+.container {
+  width: 80%;
+  margin: auto;
+  background: rgb(255, 255, 255);
+  padding: 25px;
+  border-radius: 10px;
+  border: 1px solid #aaa;
+  box-shadow: 0 0 10px rgba(10, 10, 10, 10);
+
+}
+
+h1 {
+  color: white;
+  background-color: #697fbb;
+  text-align: center;
+  font-size: 38px;
+}
+
+h2 {
+  text-align: center;
+}
+
+#salesForm {
+  width: auto;
+  height: auto;
+  padding: 10px;
+  border-radius: 10px;
+  background-color: #e2f1ff;
+  box-shadow: 0 0 2px rgba(0, 0, 0, 0.5);
+
+}
+
+.form-group {
+  margin-bottom: 15px;
+}
+
+label {
+  font-weight: bold;
+}
+
+input {
+  width: 98.5%;
+  padding: 8px;
+  margin-top: 5px;
+  border-radius: 5px;
+  border: 1px solid #aaa;
+}
+
+select {
+  width: 100%;
+  padding: 8px;
+  margin-top: 5px;
+  border-radius: 5px;
+  border: 1px solid #aaa;
+}
+
+button {
+  width: 100%;
+  padding: 10px;
+  background: blue;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 18px;
+}
+button.secondary {
+    background: #68717c;
+}
+
+#submitBtn:hover {
+  background-color: green;
+}
+
+button:hover {
+  background: #316477;
+}
+
+#salesData {
+  width: auto;
+  height: auto;
+  padding: 10px;
+  background-color: #efecec;
+  border-radius: 10px;
+  border: 1px solid #aaa;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 15px;
+}
+
+th {
+  background-color: #697fbb;
+  padding: 10px;
+  color: white;
+  border: 1px solid #5a5858;
+
+}
+
+td {
+  padding: 10px;
+  border: 1px solid #525050;
+  text-align: center;
+}
+
+.action-btn {
+  padding: 5px 10px;
+  border: none;
+  cursor: pointer;
+  color: white;
+  padding: 10px;
+  border-radius: 5px;
+}
+
+.edit-btn {
+  width: auto;
+  height: auto;
+  background: green;
+}
+
+.delete-btn {
+  width: auto;
+  height: auto;
+  background: #9e2d21;
+}
+
+.error {
+  color: red;
+  text-align: center;
+  font-weight: bold;
+}
+
+#deleteDialog {
+  border: 1px solid #aaa;
+  border-radius: 8px;
+  padding: 20px;
+  width: min(320px, calc(100% - 40px));
+}
+
+#deleteDialog::backdrop {
+  background: rgba(143, 138, 138, 0.5);
+}
+
+.confirmation-actions {
+  display: flex;
+  gap: 10px;
+}
+
+.confirmation-actions button {
+  width: auto;
+  flex: 1;
+  font-size: 16px;
+}
+
+#confirmDeleteBtn {
+  background: #d32f2f;
+}
+
+#cancelDeleteBtn {
+  background: #555;
+}
